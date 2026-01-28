@@ -1,6 +1,11 @@
 # arbextract
 
 ## usage:
+### python
+```shell
+python3 arbextract.py <xbl_config.img>
+```
+
 ### linux
 ```shell
 ./arbextract-x86_64-linux <xbl_config.img>
